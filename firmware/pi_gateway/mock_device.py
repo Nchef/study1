@@ -9,8 +9,8 @@ from protocol import build_frame
 
 # 人体状态枚举（ESP32, TYPE=0x01）
 HUMAN = {0x00: "无人", 0x01: "有人", 0x02: "静止", 0x03: "活动", 0x04: "危险区闯入"}
-# 环境告警枚举（STM32, TYPE=0x02）
-ENV = {0x01: "烟雾", 0x02: "燃气", 0x03: "积水", 0x04: "温湿度"}
+# 环境告警枚举（TYPE=0x02 的 payload 第1字节，对齐 STM32 实际传感器：烟雾/燃气/高温/温湿度）
+ENV = {0x01: "烟雾", 0x02: "燃气", 0x03: "高温", 0x04: "温湿度"}
 
 
 def gen_frame() -> bytes:
