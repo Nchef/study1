@@ -1,0 +1,25 @@
+# === Keil MDK 编译产物 ===
+Objects/
+Listings/
+Output/
+DebugConfig/
+*.uvguix.*
+*.log
+*.bak
+build.log
+flash.log
+
+# === Arduino 编译产物 ===
+build/
+*.elf
+*.bin
+
+# === 系统/编辑器 ===
+.DS_Store
+Thumbs.db
+*.o
+*.d
+*.crf
+*.lst
+*.dep
+*.iex
