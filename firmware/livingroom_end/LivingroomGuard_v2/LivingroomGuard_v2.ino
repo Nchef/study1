@@ -68,6 +68,7 @@ MyLD2410 radar(sensorSerial);
 HardwareSerial linkSerial(1);   /* UART1：RX 接厨房端，TX 接语音模块 */
 
 /* ========================= 2. 云端配置 ========================= */
+/* ⚠️ 部署前请填入你自己的真实值（勿提交真实密钥到公开仓库） */
 const char* WIFI_SSID = "你的WiFi名";
 const char* WIFI_PASS = "你的WiFi密码";
 const char* APPID      = "你的AppID";
