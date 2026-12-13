@@ -4,7 +4,7 @@
 > 面向乡村留守老人与儿童的**无感**居家安全监护系统。无需穿戴、无需摄像头，用毫米波雷达 + 环境传感器，在保护隐私的前提下，自动识别老人跌倒、儿童闯入危险区域、厨房烟雾/燃气泄漏，并通过语音播报、蜂鸣器与微信小程序即时告警。
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Platform](https://img.shields.io/badge/Platform-STM32%20%7C%20ESP32-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-STM32%20%7C%20ESP32%20%7C%20Raspberry%20Pi-brightgreen)
 
 ---
 
