@@ -102,7 +102,7 @@ study1/
 | 燃气传感器 | MQ-9 | 燃气泄漏检测 |
 | 温湿度 | DHT22 | 环境温湿度 |
 | 显示屏 | 0.96" OLED (SSD1306) | 厨房端本地显示 |
-| 边缘网关 | 树莓派（3B/4/400）+ 64GB TF 卡 | 汇聚层 · 本地决策/缓存/看板 |
+| 边缘网关（可选） | 树莓派（3B/4/400）+ 32~64GB TF 卡 | 社区版汇聚层 · 本地决策/缓存/看板 |
 
 ### 烧录
 
@@ -116,7 +116,7 @@ study1/
 cd firmware/pi_gateway
 python3 selftest.py        # 零硬件自测核心链路
 python3 run.py --mock      # 无硬件跑通看板（http://<树莓派IP>:5000）
-python3 run.py             # 接真实硬件（需 pyserial + 两个 USB-TTL）
+python3 run.py             # 接真实硬件（社区版预留，需先补 ESP32 端 AA55 帧发送）
 ```
 
 > 详细接线、协议、标定方法见 `docs/` 目录与 `firmware/pi_gateway/docs/`。
