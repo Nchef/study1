@@ -14,6 +14,17 @@ build/
 *.elf
 *.bin
 
+# === 树莓派网关（Python）运行时产物 ===
+__pycache__/
+*.py[cod]
+*.db
+community_cache.json
+backup_demo_households.json
+*.json.bak
+config_local.py
+.env
+logs/
+
 # === 系统/编辑器 ===
 .DS_Store
 Thumbs.db

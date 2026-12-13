@@ -1,0 +1,29 @@
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 运行时数据库 / 缓存 / 备份（含演示数据与云文档 ID，不应提交）
+*.db
+community_cache.json
+backup_demo_households.json
+*.json.bak
+
+# 本地私人配置（真实密钥放这里，切勿提交）
+config_local.py
+.env
+
+# 日志与演示运行时产物
+*.log
+logs/
+
+# 二进制文档与截图（如需展示可在 README 外链）
+*.docx
+*.png
+*.jpg
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

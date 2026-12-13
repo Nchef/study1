@@ -1,0 +1,2 @@
+pyserial>=3.4
+flask>=2.3
